@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\git\\East\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|D:\\Project\\git\\East\\assets\\script\\player\\playerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player\\playerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|D:\\Project\\git\\East\\assets\\script\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|d:\\project\\git\\east\\assets\\script\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|D:\\Project\\git\\East\\assets\\script\\character\\characterviewbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\character\\characterviewbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|d:\\project\\git\\east\\assets\\script\\character\\charactercontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620C482-1590-6234-BA9C-CED142DC0077}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\character\\charactercontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\Project\\git\\East\\Assets\\Script\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\AudioManager.cs",
+              "ToolTip": "D:\\Project\\git\\East\\Assets\\Script\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Script\\AudioManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:10:25.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CharacterControllerBase.cs",
+              "DocumentMoniker": "D:\\Project\\git\\East\\Assets\\Script\\Character\\CharacterControllerBase.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Character\\CharacterControllerBase.cs",
+              "ToolTip": "D:\\Project\\git\\East\\Assets\\Script\\Character\\CharacterControllerBase.cs",
+              "RelativeToolTip": "Assets\\Script\\Character\\CharacterControllerBase.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwFAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:10:17.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CharacterViewBase.cs",
+              "DocumentMoniker": "D:\\Project\\git\\East\\Assets\\Script\\Character\\CharacterViewBase.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Character\\CharacterViewBase.cs",
+              "ToolTip": "D:\\Project\\git\\East\\Assets\\Script\\Character\\CharacterViewBase.cs",
+              "RelativeToolTip": "Assets\\Script\\Character\\CharacterViewBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:10:17.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\Project\\git\\East\\Assets\\Script\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player\\PlayerController.cs",
+              "ToolTip": "D:\\Project\\git\\East\\Assets\\Script\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Script\\Player\\PlayerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:10:17.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerView.cs",
+              "DocumentMoniker": "D:\\Project\\git\\East\\Assets\\Script\\Player\\PlayerView.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player\\PlayerView.cs",
+              "ToolTip": "D:\\Project\\git\\East\\Assets\\Script\\Player\\PlayerView.cs",
+              "RelativeToolTip": "Assets\\Script\\Player\\PlayerView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:10:17.591Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

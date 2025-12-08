@@ -44,6 +44,15 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: MapDecoration1
+    uniqueID: 1476949567
+    locked: 0
+  - name: MapDecoration2
+    uniqueID: 1730222581
+    locked: 0
+  - name: MapDecoration3
+    uniqueID: 431194025
+    locked: 0
   - name: Ground
     uniqueID: 321173567
     locked: 0
